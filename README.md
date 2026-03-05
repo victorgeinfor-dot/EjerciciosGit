@@ -107,6 +107,7 @@ y listo! en nuestra cuenta de github ya tiene que estar subido. pueden ver el ne
 
 Luego también editamos este readme para agregar los comandos con los que hicimos el repositorio
 
+Primera modificación archivo README
 
 ```
 vi README.md
